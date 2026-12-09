@@ -68,3 +68,4 @@ figcaption strong { display: block; font-family: 'Space Grotesk', Arial, sans-se
   .figure-grid { grid-template-columns: 1fr; }
   .figure-grid.power-ups { gap: 20px 12px; }
 }
+
