@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ball Point Pen — Game Design Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/case-study.css">
+  <script src="assets/project-media.js" defer></script>
+</head>
+<body>
+<div class="container">
+  <header class="topbar">
+    <a class="brand" href="about.html">JX<span style="color:var(--accent)">.</span> / Portfolio</a>
+    <nav aria-label="Main navigation"><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main>
+    <section class="case-hero">
+      <h1>Ball Point Pen<span class="accent">.</span></h1>
+      <p>Become the ball at the tip of a pen. Roll through a room, leave trails of color, then pull back to see the 3D artwork you made.</p>
+      <ul class="tags" aria-label="Genre"><li>Creative box</li></ul>
+    </section>
+    <section class="demo" aria-label="Project demo">
+      <div class="media-frame">
+        <video aria-label="Ball Point Pen demo" data-video="ball-point-pen/demo" playsinline controls preload="metadata" poster="assets/ball-point-pen-cover.webp">
+          <source src="assets/ball-point-pen-demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+    <section class="section"><h2>Project Details</h2>
+<dl class="details">
+<div><dt>Team size</dt><dd>5 people</dd></div>
+<div><dt>Role</dt><dd>Game Designer &amp; Artist</dd></div>
+<div><dt>Engine</dt><dd>Unity 6</dd></div>
+<div><dt>Platform</dt><dd>Arcade controller</dd></div>
+<div><dt>Duration</dt><dd>1 week</dd></div>
+</dl>
+</section>
+    <section class="section"><h2>Design Goal</h2>
+<p>For a museum experience inspired by the Mattress Factory, I wanted visitors to feel like they had made something of their own simply by playing. Through play, I wanted them to get a feel for the artistic styles of Jackson Pollock, Yayoi Kusama, and Piet Mondrian and see how the same artwork looks in 2D and 3D.</p>
+</section>
+<section class="section"><h2>Gameplay Mechanics</h2>
+<p class="loop">Roll to paint → Use portals to change color → Flip the room → View your artwork in 2D and 3D</p>
+
+<div class="figure-grid">
+<figure>
+      <div class="media-frame">
+        <video aria-label="Roll to paint." data-video="ball-point-pen/roll" playsinline autoplay muted loop preload="metadata" poster="assets/ball-point-pen-roll.webp">
+          <source src="assets/ball-point-pen-roll.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>Roll to paint</strong>
+        Use the arcade controller’s trackball to roll the ball and leave a trail. Press a button to splatter paint. The room becomes your canvas. For each color group, one portal is highlighted at random to show where the ball will come out.</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="Blend colors." data-video="ball-point-pen/blend" playsinline autoplay muted loop preload="metadata" poster="assets/ball-point-pen-blend.webp">
+          <source src="assets/ball-point-pen-blend.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>Blend colors</strong>
+        When the ball enters a portal of a different color, its color changes, like mixing paint on a palette.</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="Flip the room." data-video="ball-point-pen/flip" playsinline autoplay muted loop preload="metadata" poster="assets/ball-point-pen-flip.webp">
+          <source src="assets/ball-point-pen-flip.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>Flip the room</strong>
+        When the ball touches the edge of the room, the room flips and gravity changes.</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="Reveal your artwork." data-video="ball-point-pen/reveal" playsinline autoplay muted loop preload="metadata" poster="assets/ball-point-pen-reveal.webp">
+          <source src="assets/ball-point-pen-reveal.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>Reveal your artwork</strong>
+        See your piece in both 2D and 3D. Use the trackball to view the 3D piece from different angles.</figcaption>
+    </figure>
+</div>
+</section>
+<section class="section"><h2>Design Challenges</h2>
+<p>The first prototype had only one room. In playtesting, we saw that once testers viewed the whole piece, they immediately thought about what they would do differently. So we built a three-room progression. Each room offered more ways to paint while giving players room to set their own goals.</p>
+</section>
+<section class="section"><h2>What I’d Test Next</h2>
+<p class="test-date"></p>
+<p>Make the jump more expressive. Test a higher, more pronounced jump. See whether visitors use it on purpose to draw their own arcs, while portals still offer a distinct way to reach new surfaces.</p>
+</section>
+<section class="section"><h2>My Contribution</h2>
+<p>As Gameplay Director, I designed the gravity-flipping room, laid out the staggered portals, and helped the team use an A/B test to choose a version of the gravity mechanic. I studied Jackson Pollock’s gestural marks, Yayoi Kusama’s repetition, and Piet Mondrian’s compositional balance to think about what visitors could create through movement.</p>
+</section>
+  </main>
+  <footer class="case-footer"><a href="projects.html">All Projects</a></footer>
+</div>
+</body>
+</html>

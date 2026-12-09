@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gnome-Mania! — Game Design Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/case-study.css">
+  <script src="assets/project-media.js" defer></script>
+</head>
+<body>
+<div class="container">
+  <header class="topbar">
+    <a class="brand" href="about.html">JX<span style="color:var(--accent)">.</span> / Portfolio</a>
+    <nav aria-label="Main navigation"><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="contact.html">Contact</a></nav>
+  </header>
+  <main>
+    <section class="case-hero">
+      <h1>Gnome-Mania<span class="accent">!</span></h1>
+      <p>A 2v2 holiday party game where you race to build the biggest snowball and become Santa Claus’s favorite goblin. Move quickly to collect gifts and snow, then coordinate your throws to disrupt the other team.</p>
+      <ul class="tags" aria-label="Genre"><li>PvP</li><li>Party Game</li></ul>
+    </section>
+    <section class="demo" aria-label="Project demo">
+      <div class="media-frame">
+        <video aria-label="Gnome-Mania! demo" data-video="gnome-mania/demo" playsinline controls preload="metadata" poster="assets/gnome-mania-cover.webp">
+          <source src="assets/gnome-mania-demo.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+    <section class="section"><h2>Project Details</h2>
+<dl class="details">
+<div><dt>Team size</dt><dd>5 people</dd></div>
+<div><dt>Role</dt><dd>Game Designer &amp; Artist</dd></div>
+<div><dt>Engine</dt><dd>Unity 6</dd></div>
+<div><dt>Platform</dt><dd>PS5</dd></div>
+<div><dt>Duration</dt><dd>2 weeks</dd></div>
+</dl>
+</section>
+    <section class="section"><h2>Design Goal</h2>
+<p>Create a fun, interactive memory with your friends. Make throwing more fun through communication and satisfying visual feedback.</p>
+</section>
+<section class="section"><h2>Core Gameplay</h2>
+<p class="loop">Roll → Pick up a present → Aim and throw → Reposition</p>
+<div class="mechanic-intro"><h3>Give both teammates a part in the throw</h3><p>The driver adjusts the camera and aims. The thrower chooses when to release the present. The challenge is to give both players room to make decisions. A good position should open up a throw the teammate can act on.</p></div><h3>Four power-ups</h3>
+<div class="figure-grid power-ups">
+<figure>
+      <div class="media-frame">
+        <video aria-label="Jingle Bell" data-video="gnome-mania/jingle-bell" playsinline autoplay muted loop preload="metadata" poster="assets/gnome-mania-jingle-bell.webp">
+          <source src="assets/gnome-mania-jingle-bell.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>Jingle Bell</strong>Makes opponents dance.</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="Hot Chocolate" data-video="gnome-mania/hot-chocolate" playsinline autoplay muted loop preload="metadata" poster="assets/gnome-mania-hot-chocolate.webp">
+          <source src="assets/gnome-mania-hot-chocolate.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>Hot Chocolate</strong>Instantly melts snow.</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="Eggnog" data-video="gnome-mania/eggnog" playsinline autoplay muted loop preload="metadata" poster="assets/gnome-mania-eggnog.webp">
+          <source src="assets/gnome-mania-eggnog.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>Eggnog</strong>Makes opponents drunk.</figcaption>
+    </figure>
+<figure>
+      <div class="media-frame">
+        <video aria-label="Teddy Bear" data-video="gnome-mania/teddy-bear" playsinline autoplay muted loop preload="metadata" poster="assets/gnome-mania-teddy-bear.webp">
+          <source src="assets/gnome-mania-teddy-bear.mp4" type="video/mp4">
+        </video>
+      </div>
+      <figcaption><strong>Teddy Bear</strong>Explodes after a countdown.</figcaption>
+    </figure>
+</div>
+</section>
+<section class="section"><h2>Design Challenges</h2>
+<div class="challenge">
+  <h3>Make throws more varied</h3>
+  <p>In the first version, players could only throw snowballs, and the goal was to hit the opposing team more often. Players mostly gathered snow and threw it, so it felt like a simple shooting game. We replaced the snowballs with five Christmas gifts, each with a different effect on impact.</p>
+</div>
+<div class="challenge">
+  <h3>Communicate each gift’s effect</h3>
+  <p>At first, the five gifts had different models, but players couldn’t tell what each one did. We added UI status indicators, text pop-ups, different gnome reactions, and full-screen effects.</p>
+</div>
+</section>
+<section class="section"><h2>What I’d Test Next</h2>
+<p>Make throwing more strategic. Basic throws would be free, while powered-up throws would use some of your own snowball, giving players a risk and payoff to weigh.</p>
+</section>
+<section class="section"><h2>My Contribution</h2>
+<p><strong>Art.</strong> Created key visual assets, including UI effects and visuals for rolling through snow.</p>
+<p><strong>Game Design.</strong> Designed the competitive gameplay and power-up effects.</p>
+</section>
+  </main>
+  <footer class="case-footer"><a href="projects.html">All Projects</a></footer>
+</div>
+</body>
+</html>
