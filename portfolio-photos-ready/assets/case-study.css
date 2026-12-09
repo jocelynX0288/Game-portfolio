@@ -68,3 +68,6 @@ figcaption strong { display: block; font-family: 'Space Grotesk', Arial, sans-se
   .figure-grid { grid-template-columns: 1fr; }
   .figure-grid.power-ups { gap: 20px 12px; }
 }
+
+/* Zoom demo footage proportionally to crop embedded black bars. */
+.demo .media-frame video { object-fit: cover; transform: scale(1.12); }
